@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0F2A22">
+  <meta name="description" content="Everyone's Kitchen – A restaurant concept dedicated to accessible and inclusive tourism.">
+  <title>Everyone's Kitchen | A Table for Everyone</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ICON LIBRARY -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+    <symbol id="i-utensils" viewBox="0 0 24 24">
+      <path d="M3 2v7a3 3 0 0 0 6 0V2M6 2v20M18 2v20M18 2c-3 3-3 7 0 9"/>
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24">
+      <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
+      <circle cx="12" cy="12" r="3"/>
+    </symbol>
+    <symbol id="i-ear" viewBox="0 0 24 24">
+      <path d="M7 10a5 5 0 1 1 10 0c0 3-3 4-3 7a2 2 0 0 1-4 0"/>
+      <path d="M7 14c0 2-1 3-1 4"/>
+    </symbol>
+    <symbol id="i-wheelchair" viewBox="0 0 24 24">
+      <circle cx="10" cy="4" r="2"/>
+      <path d="m10 7 2 7h6l3 5M8 11l-2 7h8"/>
+      <circle cx="10" cy="17" r="5"/>
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5Z"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24">
+      <path d="M20 4c-9 0-15 4-15 11a5 5 0 0 0 5 5c7 0 11-7 10-16Z"/>
+      <path d="M4 21c3-6 7-9 13-13"/>
+    </symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24">
+      <path d="M12 22V12M12 12C5 12 3 8 3 4c6 0 9 3 9 8ZM12 15c0-6 3-9 9-9 0 5-3 9-9 9Z"/>
+    </symbol>
+    <symbol id="i-wheat" viewBox="0 0 24 24">
+      <path d="M12 22V2M12 7C7 7 6 4 6 3c4 0 6 2 6 4ZM12 12c-5 0-6-3-6-4 4 0 6 2 6 4ZM12 17c-5 0-6-3-6-4 4 0 6 2 6 4ZM12 7c5 0 6-3 6-4-4 0-6 2-6 4ZM12 12c5 0 6-3 6-4-4 0-6 2-6 4ZM12 17c5 0 6-3 6-4-4 0-6 2-6 4Z"/>
+    </symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24">
+      <path d="M12 2S5 10 5 15a7 7 0 0 0 14 0c0-5-7-13-7-13Z"/>
+    </symbol>
+    <symbol id="i-nut" viewBox="0 0 24 24">
+      <path d="M12 3c-3-2-7 1-7 5-3 4-2 10 2 13 3 2 8 2 10 0 4-3 5-9 2-13 0-4-4-7-7-5Z"/>
+      <path d="M12 3v18"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/>
+      <path d="m9 12 2 2 4-4"/>
+    </symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24">
+      <path d="M12 22a7 7 0 0 0 7-7c0-4-3-7-5-10 0 4-2 5-3 6-1-3-3-5-3-5-1 4-3 6-3 9a7 7 0 0 0 7 7Z"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/>
+    </symbol>
+    <symbol id="i-users" viewBox="0 0 24 24">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+      <circle cx="9" cy="7" r="4"/>
+      <path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24">
+      <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/>
+    </symbol>
+    <symbol id="i-book" viewBox="0 0 24 24">
+      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M12 5l7 7-7 7"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M3 6h18M3 12h18M3 18h18"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m18 6-12 12M6 6l12 12"/>
+    </symbol>
+  </svg>
+
+  <!-- FIXED NAVIGATION -->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Everyone's Kitchen home">
+      <svg class="icon" aria-hidden="true"><use href="#i-utensils"/></svg>
+      <span>Everyone's Kitchen</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" type="button"
+      aria-label="Open navigation menu" aria-expanded="false"
+      aria-controls="main-navigation">
+      <svg class="icon menu-icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
+      <svg class="icon menu-icon-close" aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+
+    <nav class="main-navigation" id="main-navigation" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#philosophy">Our philosophy</a>
+      <a href="#accessibility">Accessibility</a>
+      <a href="#menu">Our menu</a>
+      <a href="#kitchen">Our kitchen</a>
+      <a href="#team">Our team</a>
+      <a class="nav-cta" href="#contact">Discover more</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HOME -->
+    <section class="hero section-dark" id="home">
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=85"
+          alt="An elegant restaurant table prepared for dinner."
+          fetchpriority="high">
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">Accessible and inclusive tourism</p>
+        <h1>Welcome to<br><em>Everyone's Kitchen</em></h1>
+        <p class="hero-description">
+          A table with room for everyone.
+          A restaurant concept where every traveller, every family
+          and every appetite has a place.
+        </p>
+        <a class="button button-gold" href="#philosophy">
+          Discover our philosophy
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-bottom">
+        <span>Hospitality without barriers</span>
+        <a href="#philosophy" aria-label="Scroll to the next section">Scroll to explore ↓</a>
+      </div>
+    </section>
+
+    <!-- 2. OUR PHILOSOPHY -->
+    <section class="philosophy section-light section-padding" id="philosophy">
+      <div class="section-heading">
+        <p class="eyebrow">01 — Our philosophy</p>
+        <h2>A Restaurant<br>for <em>Everyone</em></h2>
+      </div>
+
+      <div class="philosophy-layout">
+        <div class="philosophy-intro">
+          <p class="large-text">
+            We believe that good hospitality begins when everyone feels welcome.
+          </p>
+          <p>
+            Accessible tourism means creating experiences that people can enjoy
+            independently, comfortably and with dignity, regardless of their
+            abilities or individual needs.
+          </p>
+        </div>
+
+        <div class="philosophy-image">
+          <img
+            src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1400&q=85"
+            alt="Friends sharing a meal around a restaurant table."
+            loading="lazy">
+        </div>
+      </div>
+
+      <div class="principles-grid">
+        <article class="principle-card">
+          <span class="card-number">01</span>
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-heart"/></svg>
+          <h3>Welcome</h3>
+          <p>Every guest deserves to feel respected, comfortable and valued.</p>
+        </article>
+
+        <article class="principle-card">
+          <span class="card-number">02</span>
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-wheelchair"/></svg>
+          <h3>Access</h3>
+          <p>Spaces, communication and services should be designed for everyone.</p>
+        </article>
+
+        <article class="principle-card">
+          <span class="card-number">03</span>
+          <svg class="icon icon-large" aria-hidden="true"><use href="#i-leaf"/></svg>
+          <h3>Choice</h3>
+          <p>Different dietary needs and preferences should have a place at our table.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. ACCESSIBILITY: VISUAL AND HEARING -->
+    <section class="accessibility section-dark section-padding" id="accessibility">
+      <div class="section-heading">
+        <p class="eyebrow">02 — Accessibility</p>
+        <h2>a pleasant interaction<br></em></h2>
+        <p class="section-intro">
+          Communication should never be a barrier to enjoying a meal.
+          We provide different ways to discover the menu and communicate with our team.
+        </p>
+      </div>
+
+      <div class="accessibility-layout">
+        <div class="accessibility-image">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=85"
+            alt="A welcoming restaurant interior with tables and comfortable seating."
+            loading="lazy">
+        </div>
+
+        <div class="accessibility-content">
+          <div class="tabs" data-tabs>
+            <div class="tabs-list" role="tablist" aria-label="Communication accessibility">
+              <button class="tab" id="tab-vision" type="button" role="tab"
+                aria-selected="true" aria-controls="panel-vision" tabindex="0">
+                <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+                Blind and low-vision guests
+              </button>
+              <button class="tab" id="tab-hearing" type="button" role="tab"
+                aria-selected="false" aria-controls="panel-hearing" tabindex="-1">
+                <svg class="icon" aria-hidden="true"><use href="#i-ear"/></svg>
+                Deaf and hard-of-hearing guests
+              </button>
+            </div>
+
+            <div class="tab-panel" id="panel-vision" role="tabpanel"
+              aria-labelledby="tab-vision" tabindex="0">
+              <h3>Finding your way with confidence</h3>
+              <ul class="feature-list">
+                <li>Braille and large-print menus are available.</li>
+                <li>Staff can read the menu aloud when requested.</li>
+                <li>Food positions can be described using a clock-face system.</li>
+                <li>Walkways are kept clear and easy to navigate.</li>
+                <li>Assistance dogs are welcome.</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" id="panel-hearing" role="tabpanel"
+              aria-labelledby="tab-hearing" tabindex="0" hidden>
+              <h3>Clear and visual communication</h3>
+              <ul class="feature-list">
+                <li>Illustrated menus help guests understand the dishes.</li>
+                <li>Staff can communicate using pen, paper or a tablet.</li>
+                <li>Team members face guests and speak clearly.</li>
+                <li>Orders can be confirmed visually.</li>
+                <li>Good lighting makes communication easier.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ACCESSIBILITY: SPACE AND COMMUNICATION -->
+    <section class="inclusive-space section-light section-padding">
+      <div class="section-heading">
+        <p class="eyebrow">03 — Comfort and independence</p>
+        <h2>Space, calm and<br><em>clear communication</em></h2>
+        <p class="section-intro">
+          Every guest experiences a restaurant differently.
+          Small details can make a big difference.
+        </p>
+      </div>
+
+      <div class="inclusive-layout">
+        <div class="inclusive-image">
+          <img
+            src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=85"
+            alt="A comfortable restaurant dining area."
+            loading="lazy">
+        </div>
+
+        <div class="tabs tabs-light" data-tabs>
+          <div class="tabs-list" role="tablist" aria-label="Different accessibility needs">
+            <button class="tab" id="tab-wheelchair" type="button" role="tab"
+              aria-selected="true" aria-controls="panel-wheelchair" tabindex="0">
+              <svg class="icon" aria-hidden="true"><use href="#i-wheelchair"/></svg>
+              Wheelchair users
+            </button>
+            <button class="tab" id="tab-autism" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-autism" tabindex="-1">
+              <svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg>
+              Autistic guests
+            </button>
+            <button class="tab" id="tab-down" type="button" role="tab"
+              aria-selected="false" aria-controls="panel-down" tabindex="-1">
+              <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>
+              Guests with Down syndrome
+            </button>
+          </div>
+
+          <div class="tab-panel" id="panel-wheelchair" role="tabpanel"
+            aria-labelledby="tab-wheelchair" tabindex="0">
+            <h3>Comfortable and accessible spaces</h3>
+            <ul class="feature-list">
+              <li>Step-free entrance and accessible pathways.</li>
+              <li>Wide aisles and enough space around tables.</li>
+              <li>Accessible restrooms.</li>
+              <li>Menus and payment options within comfortable reach.</li>
+              <li>A choice of suitable seating arrangements.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" id="panel-autism" role="tabpanel"
+            aria-labelledby="tab-autism" tabindex="0" hidden>
+            <h3>A calm and predictable experience</h3>
+            <ul class="feature-list">
+              <li>A quieter area is available when possible.</li>
+              <li>Photos of the restaurant and menu can be viewed in advance.</li>
+              <li>Staff use clear and literal communication.</li>
+              <li>Predictable routines and clear explanations are encouraged.</li>
+              <li>Guests can use their own headphones or comfort items.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" id="panel-down" role="tabpanel"
+            aria-labelledby="tab-down" tabindex="0" hidden>
+            <h3>Simple and respectful communication</h3>
+            <ul class="feature-list">
+              <li>Easy-read menus with clear descriptions and images.</li>
+              <li>Staff address the guest directly.</li>
+              <li>Choices are presented one step at a time when helpful.</li>
+              <li>Team members communicate with patience.</li>
+              <li>Support is offered only when wanted or needed.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. FOOD FOR EVERYONE -->
+    <section class="food-menu section-dark section-padding" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">04 — Food for everyone</p>
+        <h2>A menu with a place<br>for <em>every diet</em></h2>
+        <p class="section-intro">
+          Different needs, different choices, one shared table.
+          Our menu includes options for a variety of dietary preferences.
+        </p>
+      </div>
+
+    <div class="menu-image">
+  <img
+    id="menu-category-image"
+    src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1400&q=85"
+    alt="Wild mushroom risotto."
+    loading="lazy">
+</div>
+
+        <div class="menu-content">
+          <div class="tabs" data-tabs>
+            <div class="tabs-list" role="tablist" aria-label="Dietary options">
+              <button class="tab" id="tab-vegetarian" type="button" data-image="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1400&q=85" role="tab"
+                aria-selected="true" aria-controls="panel-vegetarian" tabindex="0">
+                Vegetarian
+              </button>
+              <button class="tab" id="tab-vegan" type="button" data-image="https://onetaprecipes.com/wp-content/uploads/2026/03/rcp-0000943__vegetable-and-chickpea-tagine__dish_16x9__v01-2.jpeg" role="tab"
+                aria-selected="false" aria-controls="panel-vegan" tabindex="-1">
+                Vegan
+              </button>
+              <button class="tab" id="tab-gluten" type="button" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85" role="tab"
+                aria-selected="false" aria-controls="panel-gluten" tabindex="-1">
+                Gluten-free
+              </button>
+              <button class="tab" id="tab-lactose" type="button" data-image="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1400&q=85" role="tab"
+                aria-selected="false" aria-controls="panel-lactose" tabindex="-1">
+                Lactose-free
+              </button>
+              <button class="tab" id="tab-nut" type="button" data-image="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1400&q=85" role="tab"
+                aria-selected="false" aria-controls="panel-nut" tabindex="-1">
+                Nut-free
+              </button>
+            </div>
+
+            <div class="tab-panel" id="panel-vegetarian" role="tabpanel"
+              aria-labelledby="tab-vegetarian" tabindex="0">
+              <p class="dish-category">Vegetarian selection</p>
+              <h3 class="dish">Wild Mushroom Risotto</h3>
+              <p>Slow-cooked rice with seasonal mushrooms, fresh herbs and vegetable stock, without meat or fish.</p>
+            </div>
+
+            <div class="tab-panel" id="panel-vegan" role="tabpanel"
+              aria-labelledby="tab-vegan" tabindex="0" hidden>
+              <p class="dish-category">Plant-based selection</p>
+              <h3 class="dish">Roasted Vegetable and Chickpea Tagine</h3>
+              <p>A warm combination of spices, roasted vegetables and chickpeas, prepared without animal products.</p>
+            </div>
+
+            <div class="tab-panel" id="panel-gluten" role="tabpanel"
+              aria-labelledby="tab-gluten" tabindex="0" hidden>
+              <p class="dish-category">Gluten-free selection</p>
+              <h3 class="dish">Creamy Polenta with Grilled Vegetables</h3>
+              <p>A comforting dish made with naturally gluten-free ingredients and separate utensils to reduce cross-contact.</p>
+            </div>
+
+            <div class="tab-panel" id="panel-lactose" role="tabpanel"
+              aria-labelledby="tab-lactose" tabindex="0" hidden>
+              <p class="dish-category">Lactose-free selection</p>
+              <h3 class="dish">Pumpkin Soup with Oat Cream</h3>
+              <p>A smooth, comforting soup made with olive oil and oat cream instead of dairy.</p>
+            </div>
+
+            <div class="tab-panel" id="panel-nut" role="tabpanel"
+              aria-labelledby="tab-nut" tabindex="0" hidden>
+              <p class="dish-category">Nut-free selection</p>
+              <h3 class="dish">Herb-roasted Chicken with Seasonal Vegetables</h3>
+              <p>Prepared without nuts as an ingredient, using a pesto made from seeds and herbs.</p>
+            </div>
+          </div>
+
+          <div class="allergy-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+            <p>
+              We take care to reduce risks, but guests with allergies should
+              always tell our team before ordering. Ingredients and possible
+              cross-contact must be checked with our staff.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. OUR KITCHEN -->
+    <section class="kitchen section-light section-padding" id="kitchen">
+      <div class="section-heading">
+        <p class="eyebrow">05 — Behind the scenes</p>
+        <h2>A Kitchen<br>Without <em>Barriers</em></h2>
+        <p class="section-intro">
+          The kitchen is organised so that safe, thoughtful food reaches every table.
+          Clear spaces and good teamwork help us serve every guest.
+        </p>
+      </div>
+
+      <div class="kitchen-layout">
+        <div class="kitchen-image">
+          <img
+            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1400&q=85"
+            alt="A chef preparing food in a clean professional kitchen."
+            loading="lazy">
+        </div>
+
+        <div class="kitchen-zones">
+          <article class="kitchen-card">
+            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+            <div>
+              <span class="card-number">01</span>
+              <h3>Allergen-aware preparation</h3>
+              <p>Separate boards, utensils and clear labels help reduce cross-contact.</p>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <svg class="icon" aria-hidden="true"><use href="#i-sprout"/></svg>
+            <div>
+              <span class="card-number">02</span>
+              <h3>Vegetarian and vegan station</h3>
+              <p>A dedicated space for plant-based dishes, kept apart from meat and fish.</p>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <svg class="icon" aria-hidden="true"><use href="#i-flame"/></svg>
+            <div>
+              <span class="card-number">03</span>
+              <h3>Hot kitchen</h3>
+              <p>Cooked dishes are prepared in an organised area with clear communication between cooks.</p>
+            </div>
+          </article>
+
+          <article class="kitchen-card">
+            <svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg>
+            <div>
+              <span class="card-number">04</span>
+              <h3>Service area</h3>
+              <p>Every order leaves with its notes attached, so the team knows each guest's needs.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INCLUSIVE EMPLOYMENT -->
+    <section class="team section-dark section-padding" id="team">
+      <div class="section-heading">
+        <p class="eyebrow">06 — Our people</p>
+        <h2>Inclusive <em>Employment</em></h2>
+        <p class="section-intro">
+          Inclusion is not only about welcoming guests.
+          It also means creating real opportunities for people to work,
+          contribute and grow together.
+        </p>
+      </div>
+
+      <div class="team-layout">
+        <div class="team-image">
+          <img
+            src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=1400&q=85"
+            alt="Restaurant colleagues working together as a team."
+            loading="lazy">
+        </div>
+
+        <div class="team-content">
+          <article class="team-point">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <div>
+              <h3>A Team of Two</h3>
+              <p>Every table is served by two colleagues: a waiter with a disability and a supporting waiter working alongside them.</p>
+            </div>
+          </article>
+
+          <article class="team-point">
+            <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>
+            <div>
+              <h3>Real Opportunities</h3>
+              <p>Every employee has an active role in the service, with responsibilities suited to their skills, interests and abilities.</p>
+            </div>
+          </article>
+
+          <article class="team-point">
+            <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+            <div>
+              <h3>Working Together</h3>
+              <p>Colleagues share responsibilities, support each other when needed and build a workplace based on respect and teamwork.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CLOSING MESSAGE -->
+    <section class="closing section-dark" id="contact">
+      <div class="closing-image">
+        <img
+          src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=2000&q=85"
+          alt="A long table set for a shared meal, with candles and plates ready for guests."
+          loading="lazy">
+      </div>
+
+      <div class="closing-overlay"></div>
+
+      <div class="closing-content">
+        <p class="eyebrow">Our message</p>
+        <h2>Everyone<br><em>Belongs</em></h2>
+        <p>
+          Accessible tourism is not a special service.
+          It is simply hospitality done well, with a table,
+          a welcome and a meal for every guest.
+        </p>
+        <a class="button button-gold" href="#home">
+          Back to the beginning
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">Everyone's Kitchen</a>
+    <p>A table with room for everyone.</p>
+    <span>Accessible and Inclusive Tourism — School Project</span>
+  </footer>
+
+</body>
+</html>
